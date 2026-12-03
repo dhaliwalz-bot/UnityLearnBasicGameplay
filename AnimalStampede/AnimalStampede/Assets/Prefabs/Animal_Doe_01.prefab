@@ -931,6 +931,7 @@ GameObject:
   - component: {fileID: 3798391674796806190}
   - component: {fileID: 5017467020310901674}
   - component: {fileID: 6458267153078105400}
+  - component: {fileID: 8168255321384642696}
   m_Layer: 0
   m_Name: Animal_Doe_01
   m_TagString: Untagged
@@ -998,3 +999,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 10
+--- !u!114 &8168255321384642696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8653774770205787938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5eb5c4f0605cd942a8c22ccb0a88126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds

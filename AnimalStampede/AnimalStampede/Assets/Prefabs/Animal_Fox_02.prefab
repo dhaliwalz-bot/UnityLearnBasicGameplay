@@ -195,6 +195,7 @@ GameObject:
   - component: {fileID: 2395117517180135664}
   - component: {fileID: 5428278295663487266}
   - component: {fileID: 5358425314183119677}
+  - component: {fileID: 4245515701906233409}
   m_Layer: 0
   m_Name: Animal_Fox_02
   m_TagString: Untagged
@@ -264,6 +265,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
   speed: 5
+--- !u!114 &4245515701906233409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 454129569504835295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5eb5c4f0605cd942a8c22ccb0a88126, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
 --- !u!1 &1550135871919185687
 GameObject:
   m_ObjectHideFlags: 0
