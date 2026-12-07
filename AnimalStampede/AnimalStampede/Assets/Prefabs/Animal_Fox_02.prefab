@@ -197,6 +197,7 @@ GameObject:
   - component: {fileID: 5358425314183119677}
   - component: {fileID: 4245515701906233409}
   - component: {fileID: 39010110818785709}
+  - component: {fileID: -2502188916962281655}
   m_Layer: 0
   m_Name: Animal_Fox_02
   m_TagString: Untagged
@@ -299,6 +300,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.15327807, y: 0.2567492, z: 0.4010915}
   m_Center: {x: -0.0052786353, y: 0.10657132, z: 0.010592318}
+--- !u!114 &-2502188916962281655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 454129569504835295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c6c97db719e2144cba3cef9926a7e02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &1550135871919185687
 GameObject:
   m_ObjectHideFlags: 0

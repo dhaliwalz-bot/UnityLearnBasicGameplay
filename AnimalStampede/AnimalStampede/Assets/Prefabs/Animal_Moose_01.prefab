@@ -933,6 +933,7 @@ GameObject:
   - component: {fileID: 3335627065042512332}
   - component: {fileID: 2442478387481883167}
   - component: {fileID: 3478246338744325720}
+  - component: {fileID: 4402984268021301835}
   m_Layer: 0
   m_Name: Animal_Moose_01
   m_TagString: Untagged
@@ -1033,3 +1034,15 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.27783886, y: 0.54300976, z: 0.5641797}
   m_Center: {x: -0.004857746, y: 0.2564201, z: 0.07303633}
+--- !u!114 &4402984268021301835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8958273828312655018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c6c97db719e2144cba3cef9926a7e02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
